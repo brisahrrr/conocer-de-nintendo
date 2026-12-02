@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f5ed">
+  <meta name="description" content="Sabores de nuestra tierra: platos típicos, ingredientes frescos y cocina hecha con cariño. Descubre nuestro menú y reserva tu mesa.">
+  <title>Raíces &amp; Sazón | Cocina típica con corazón</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#inicio" aria-label="Raíces y Sazón, inicio"><span class="brand-mark" aria-hidden="true">R<span>&amp;</span></span><span class="brand-name">Raíces <span>&amp; Sazón</span></span></a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menú"><span></span><span></span></button>
+      <nav id="main-nav" class="main-nav" aria-label="Navegación principal">
+        <a href="#menu">Nuestro menú</a><a href="#historia">Nuestra historia</a><a href="#experiencia">La experiencia</a><a class="nav-cta" href="#reservas">Reserva una mesa <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero" id="inicio">
+      <div class="hero-photo" role="img" aria-label="Mesa servida con platos tradicionales y hierbas frescas"></div>
+      <div class="hero-shade"></div>
+      <div class="container hero-content">
+        <p class="eyebrow light"><span></span> Cocina típica · Ingredientes de aquí</p>
+        <h1>El sabor de<br>sentirse en casa.</h1>
+        <p class="hero-copy">Recetas con historia, ingredientes frescos y ese cariño que se nota en cada bocado.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#menu">Descubre el menú <span aria-hidden="true">↓</span></a><a class="text-link light-link" href="#historia">Conoce nuestra historia <span aria-hidden="true">→</span></a></div>
+        <div class="hero-note"><span class="note-icon" aria-hidden="true">✳</span><span>Hecho a mano,<br>servido con el corazón.</span></div>
+      </div>
+      <div class="hero-stamp" aria-hidden="true"><span>BUENO, FRESCO</span><b>Y NUESTRO</b><span>✳ DESDE SIEMPRE ✳</span></div>
+    </section>
+
+    <section class="intro section-pad" aria-label="Nuestra cocina">
+      <div class="container intro-grid"><p class="eyebrow"><span></span> Una mesa para compartir</p><div><h2>Tradición que se<br>disfruta <em>despacito.</em></h2><p class="intro-copy">Celebramos los sabores de nuestra tierra con platos generosos, productos de temporada y recetas que pasan de una generación a otra.</p><a class="text-link" href="#historia">Así cocinamos <span aria-hidden="true">→</span></a></div><div class="intro-decoration" aria-hidden="true">✳<small>BUEN<br>PROVECHO</small></div></div>
+    </section>
+
+    <section class="menu-section section-pad" id="menu">
+      <div class="container">
+        <div class="section-heading"><div><p class="eyebrow"><span></span> Preparado al momento</p><h2>Los favoritos<br><em>de la casa.</em></h2></div><p class="section-description">Un menú lleno de color, aromas y recetas que saben a hogar. ¿Qué se te antoja hoy?</p></div>
+        <div class="filter-row" role="group" aria-label="Filtrar platos por categoría"><button class="filter-button active" data-filter="todos" aria-pressed="true">Todo el menú</button><button class="filter-button" data-filter="tradicional" aria-pressed="false">Tradicionales</button><button class="filter-button" data-filter="para-compartir" aria-pressed="false">Para compartir</button><button class="filter-button" data-filter="dulce" aria-pressed="false">Algo dulce</button></div>
+        <div class="dish-grid">
+          <article class="dish-card" data-category="tradicional"><div class="dish-image"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85" alt="Sopa casera con verduras, hierbas y un toque de limón" loading="lazy"><span class="dish-tag">Favorito</span></div><div class="dish-info"><div class="dish-title"><h3>Sopa de la abuela</h3><span class="price">$12</span></div><p>Caldito lento, verduras de temporada, hierbas frescas y mucho cariño.</p><span class="dish-meta">♡ Reconfortante <i>·</i> Suave</span></div></article>
+          <article class="dish-card" data-category="tradicional"><div class="dish-image"><img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=900&q=85" alt="Plato tradicional de arroz con vegetales y acompañamientos" loading="lazy"></div><div class="dish-info"><div class="dish-title"><h3>Arroz de la casa</h3><span class="price">$16</span></div><p>Arroz aromático, vegetales salteados y nuestra mezcla secreta de especias.</p><span class="dish-meta">✳ De temporada <i>·</i> Completo</span></div></article>
+          <article class="dish-card" data-category="para-compartir"><div class="dish-image"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=85" alt="Plato para compartir con carnes asadas y verduras frescas" loading="lazy"><span class="dish-tag">Para compartir</span></div><div class="dish-info"><div class="dish-title"><h3>Tabla de la tierra</h3><span class="price">$24</span></div><p>Sabores a la parrilla, acompañamientos de temporada y salsitas de la casa.</p><span class="dish-meta">♡ Generosa <i>·</i> Ideal para dos</span></div></article>
+          <article class="dish-card" data-category="dulce"><div class="dish-image"><img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=900&q=85" alt="Postre cremoso con fruta fresca y hojas de menta" loading="lazy"><span class="dish-tag">Dulce final</span></div><div class="dish-info"><div class="dish-title"><h3>Dulce de temporada</h3><span class="price">$8</span></div><p>Postre hecho en casa con fruta fresca, un toque de canela y recuerdos felices.</p><span class="dish-meta">✳ Hecho en casa <i>·</i> Delicado</span></div></article>
+        </div>
+        <p class="menu-footnote">* Menú y precios de muestra: pueden variar según temporada y disponibilidad. Consulta por opciones vegetarianas y alérgenos.</p>
+        <div class="center-action"><a class="button button-outline" href="#reservas">Ven a probarlos <span aria-hidden="true">→</span></a></div>
+      </div>
+    </section>
+
+    <section class="story-section section-pad" id="historia">
+      <div class="container story-grid"><div class="story-image"><img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1100&q=85" alt="Cocina cálida donde se preparan recetas con ingredientes frescos" loading="lazy"><span class="image-caption">Con tiempo, con cariño, como debe ser.</span></div><div class="story-copy"><p class="eyebrow"><span></span> Nuestra historia</p><h2>Una receta siempre<br>empieza con <em>cariño.</em></h2><p>Raíces &amp; Sazón nació alrededor de una mesa familiar, entre recetas heredadas, sobremesas largas y la alegría de compartir. Hoy cocinamos con el mismo espíritu: honrando lo nuestro y dando la bienvenida a todos.</p><p>Elegimos ingredientes frescos, apoyamos a productores cercanos y preparamos cada plato como si fuera para nuestra propia familia.</p><a class="text-link" href="#experiencia">Lo que nos hace especiales <span aria-hidden="true">→</span></a><div class="signature">Con cariño, <strong>la familia Raíces</strong></div></div></div>
+    </section>
+
+    <section class="values-section" id="experiencia"><div class="container values-grid"><div class="value"><span class="value-icon" aria-hidden="true">✳</span><h3>Ingredientes frescos</h3><p>Elegidos con cuidado y de acuerdo con lo mejor de cada temporada.</p></div><div class="value"><span class="value-icon" aria-hidden="true">♡</span><h3>Recetas con historia</h3><p>Tradición familiar servida con un toque propio y mucho cariño.</p></div><div class="value"><span class="value-icon" aria-hidden="true">⌂</span><h3>Un lugar para todos</h3><p>Ven por un almuerzo, quédate por la conversación y vuelve cuando quieras.</p></div></div></section>
+
+    <section class="reservation-section section-pad" id="reservas"><div class="container reservation-grid"><div class="reservation-copy"><p class="eyebrow light"><span></span> Tu mesa te espera</p><h2>Las mejores<br>historias pasan<br><em>alrededor de la mesa.</em></h2><p>Cuéntanos cuándo vienes y te ayudamos a preparar una visita especial.</p><div class="contact-details"><p><span aria-hidden="true">⌖</span> Tu ciudad · Dirección por confirmar</p><p><span aria-hidden="true">◷</span> Mar–Dom · 12:00–22:00</p><p><span aria-hidden="true">☎</span> <a href="tel:+0000000000">+00 000 000 000</a></p></div><p class="placeholder-note">Recuerda actualizar la dirección, teléfono y horarios antes de publicar.</p></div><form class="reservation-form" id="reservation-form"><h3>Reserva tu mesa</h3><p>Déjanos tus datos y nos pondremos en contacto.</p><div class="form-row"><label>Tu nombre<input name="name" type="text" placeholder="Nombre y apellido" autocomplete="name" required></label><label>Teléfono<input name="phone" type="tel" placeholder="+00 000 000 000" autocomplete="tel" required></label></div><div class="form-row"><label>Fecha<input name="date" type="date" required></label><label>Personas<select name="guests" required><option value="" disabled selected>Selecciona</option><option>1 persona</option><option>2 personas</option><option>3 personas</option><option>4 personas</option><option>5 o más</option></select></label></div><label>¿Algo más que debamos saber?<textarea name="message" rows="3" placeholder="Celebración, preferencias o alergias"></textarea></label><button class="button button-primary form-submit" type="submit">Solicitar reserva <span aria-hidden="true">→</span></button><p class="form-status" id="form-status" role="status" aria-live="polite"></p><small>La solicitud es una demostración y no se envía hasta conectar el formulario con un servicio de reservas.</small></form></div></section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-main"><a class="brand footer-brand" href="#inicio"><span class="brand-mark" aria-hidden="true">R<span>&amp;</span></span><span class="brand-name">Raíces <span>&amp; Sazón</span></span></a><p>Sabores de nuestra tierra.<br>Hechos para compartir.</p><div class="footer-links"><a href="#menu">Menú</a><a href="#historia">Nosotros</a><a href="#reservas">Contacto</a><a href="#reservas">Instagram ↗</a></div></div><div class="container footer-bottom"><span>© <span id="year"></span> Raíces &amp; Sazón. Todos los derechos reservados.</span><span>Hecho con <span class="heart">♥</span> y sazón.</span></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
